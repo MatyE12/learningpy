@@ -1,0 +1,1 @@
+snacks = ["snickers","mars","lion","muezli bar"]
